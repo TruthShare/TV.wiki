@@ -1,1 +1,5 @@
-<div style="float:left;zoom:1;margin:5px 30px"><a href="http://url.cn/OfJEsV" style="cursor:pointer;text-decoration:none;color:rgb(0, 0, 0)" target="_blank"><span style="border-style:solid;border-width:0px 0px 0px 1px;border-color:rgb(233, 252, 255);overflow:hidden;padding:5px 10px 0px;display:block"><span style="border:1px solid rgb(233, 252, 255);padding:2px;display:block"><span style="overflow:hidden;zoom:1;display:block"></span><span style="z-index:1;left:0px;top:0px;display:block"><img src="http://y.photo.qq.com/img?s=320a2EtdR&amp;l=y.jpg" style="display:block;margin-left:0px;height:95px"></span><span style="bottom:0px;right:0px;font-family:宋体;font-size:16px;color:rgb(0, 0, 238)">2014/07/03(2)</span></span></span></a></div>
+# Welcome to the TV wiki!
+### [看不一样的新闻1](http://blog.sina.com.cn/u/5123699488)
+### [看不一样的新闻2](http://blog.sina.com.cn/u/3984543738)
+### [不一样的新闻1](http://kjdhfng.blog.163.com/)
+![](http://b338.photo.store.qq.com/psb?/V13k3Nzz3Wsb4K/kRPdPO8rwl7UbAuSn38OL9bePEsjI10Bc.01O.sXUyk!/b/dEMEhsmjAAAA&bo=pALNAQAAAAADB0g!&rf=viewer_4)
