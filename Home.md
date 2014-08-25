@@ -1,5 +1,5 @@
 # 欢迎光临!点击即可观看！
-#### [`全球新闻`](http://dhejkdf.blog.163.com/)|[`中国禁闻`](http://hjutfdp.blog.163.com/)|[`新闻周刊`](http://blog.sina.com.cn/u/5123699488)|[`社区巡航`](http://blog.sina.com.cn/u/5123699488)|[`世事关心`](http://blog.sina.com.cn/u/5123699488)
+#### [`全球新闻`](http://dhejkdf.blog.163.com/)|[`中国禁闻`](http://hjutfdp.blog.163.com/)|[`新闻周刊`](http://qwfghyuz.blog.163.com/)|[`社区巡航`](http://blog.sina.com.cn/u/5123699488)|[`世事关心`](http://blog.sina.com.cn/u/5123699488)
 #### 点击以下图片
 <div>
 <div style="text-align:center">&nbsp;<a href="http://kjdhfng.blog.163.com/" title="新唐人全球新闻"><img src="http://b338.photo.store.qq.com/psb?/V13k3Nzz3Wsb4K/kRPdPO8rwl7UbAuSn38OL9bePEsjI10Bc.01O.sXUyk!/b/dEMEhsmjAAAA&amp;bo=pALNAQAAAAADB0g!&amp;rf=viewer_4"></a></div>
