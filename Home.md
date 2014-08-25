@@ -2,7 +2,7 @@
 #### [`全球新闻`](http://dhejkdf.blog.163.com/)|[`中国禁闻`](http://hjutfdp.blog.163.com/)|[`新闻周刊`](http://qwfghyuz.blog.163.com/)|[`社区巡航`](http://skelcoigu.blog.163.com/)|[`世事关心`](http://dkjefnb.blog.163.com/)
 #### 点击以下图片
 <div>
-<div style="text-align:center">&nbsp;<a href="http://kjdhfng.blog.163.com/" title="新唐人全球新闻"><img src="http://b338.photo.store.qq.com/psb?/V13k3Nzz3Wsb4K/kRPdPO8rwl7UbAuSn38OL9bePEsjI10Bc.01O.sXUyk!/b/dEMEhsmjAAAA&amp;bo=pALNAQAAAAADB0g!&amp;rf=viewer_4"></a></div>
+<div style="text-align:center">&nbsp;<a href="http://kjdhfng.blog.163.com/" title="新唐人全球新闻"><img src="http://y.photo.qq.com/img?s=HwLAFoopC&l=y.jpg"></a></div>
 <br/>
 <br/>
 </div>
