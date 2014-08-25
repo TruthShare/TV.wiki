@@ -3,4 +3,3 @@
 ### 点击以下图片
 <div style="text-align:center">&nbsp;<a href="http://blog.sina.com.cn/u/5123699488" title="http://blog.sina.com.cn/u/5123699488"><img src="http://b338.photo.store.qq.com/psb?/V13k3Nzz3Wsb4K/kRPdPO8rwl7UbAuSn38OL9bePEsjI10Bc.01O.sXUyk!/b/dEMEhsmjAAAA&amp;bo=pALNAQAAAAADB0g!&amp;rf=viewer_4"></a></div>
 <br/>
-</div>
