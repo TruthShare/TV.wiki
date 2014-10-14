@@ -2,7 +2,7 @@
 #### [`全球新闻在线看`](http://blog.sina.com.cn/u/5123699488)|[`播放器下载地址一`](http://pan.baidu.com/s/1i3wxpTr)|[`播放器下载地址二`](http://url.cn/WQhhlJ)
 #### 点击以下图片
 <div>
-<div style="text-align:center">&nbsp;<a href="http://dsljgawe.blog.163.com/" title="新唐人全球新闻"><img src="http://y.photo.qq.com/img?s=r3nJMZzTe&l=y.jpg"></a></div>
+<div style="text-align:center">&nbsp;<a href="http://dsljgawe.blog.163.com/" title="新唐人全球新闻"><img src="http://y.photo.qq.com/img?s=pg9EPLqw3&amp;l=y.jpg"></a></div>
 <br/>
 <br/>
 </div>
