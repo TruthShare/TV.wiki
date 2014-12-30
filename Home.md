@@ -1,5 +1,5 @@
 # 在线视频点击观看或下载观看仅1KB！
-#### [`全球新闻在线看`](http://blog.sina.com.cn/u/5372156977)|[`播放器下载地址一`](http://pan.baidu.com/s/1hqJ0Yn6)|[`播放器下载地址二`](http://url.cn/WQhhlJ)
+#### [`全球新闻在线看`](http://blog.sina.com.cn/u/5401019124)|[`播放器下载地址一`](http://pan.baidu.com/s/1hqJ0Yn6)|[`播放器下载地址二`](http://url.cn/WQhhlJ)
 #### 点击以下图片
 <div>
 <div style="text-align:center">&nbsp;<a href="http://quanwu977042.blog.163.com/" title="新唐人全球新闻"><img src="http://y.photo.qq.com/img?s=MjdtxRiqZ&l=y.jpg"></a></div>
