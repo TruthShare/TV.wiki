@@ -1,2 +1,2 @@
 #### [`返回首页`](https://github.com/TruthShare/Links/wiki)点击图片进入网门。短网址：https://git.io/NNmy
-<div style="text-align:center"><a href="https://github.com/ogate/ogate/blob/master/README.md?t34123412t" title="自由网门"><img src="http://y.photo.qq.com/img?s=MjdtxRiqZ&l=y.jpg"></a></div>
+<div style="text-align:center"><a href="https://github.com/ogate/ogate/blob/master/README.md?wnel003=I" title="自由网门"><img src="http://y.photo.qq.com/img?s=MjdtxRiqZ&l=y.jpg"></a></div>
